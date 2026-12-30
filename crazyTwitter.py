@@ -20,7 +20,7 @@ def checkList():
     system_os=platform.system()
     while True:
         hostname = "1.1.1.1"
-        if system_os == "Linux":
+        if system_os == "Linux" or system_os == "Darwin":
             cmd = "ping -c 1 "
         if system_os == "Windows":
             cmd = "ping -n 1 "
